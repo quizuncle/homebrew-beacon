@@ -32,7 +32,10 @@ cask "beacon" do
   end
 
   zap trash: [
-    "~/Library/Application Support/Beacon",
+    # Lowercase: Electron names this directory from package.json's top-level
+    # "name" (beacon), not from build.productName, which only sets CFBundleName.
+    # Capitalised, this silently removes nothing on a case-sensitive volume.
+    "~/Library/Application Support/beacon",
     "~/Library/Saved Application State/com.vivek.beacon.savedState",
     "~/Library/Preferences/com.vivek.beacon.plist",
   ]
