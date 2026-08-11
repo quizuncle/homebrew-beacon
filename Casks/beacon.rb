@@ -12,7 +12,7 @@ cask "beacon" do
 
   name "Beacon"
   desc "Keyboard-first desktop API client (Postman-style)"
-  homepage "https://github.com/quizuncle/beacon-releases"
+  homepage "https://beacon.quizuncle.com/"
 
   # Beacon.app's Info.plist sets LSMinimumSystemVersion 12.0, so declare the same
   # floor here. Without it, Homebrew installs happily onto older macOS and the app
