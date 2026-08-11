@@ -18,7 +18,11 @@ cask "beacon" do
   # floor here. Without it, Homebrew installs happily onto older macOS and the app
   # then fails to launch, and "brew audit --online" fails the cask outright with
   # "Artifact defined :monterey ... but the cask declared no minimum".
-  depends_on macos: ">= :monterey"
+  #
+  # A bare symbol is the minimum, not an exact match: `depends_on macos:` parses
+  # with a default comparator of ">=" (Homebrew/cask/dsl/depends_on.rb). The old
+  # ">= :monterey" string form meant the same thing and is deprecated.
+  depends_on macos: :monterey
 
   app "Beacon.app"
 
