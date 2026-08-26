@@ -2,7 +2,6 @@ class BeaconCli < Formula
   desc "Headless runner for Beacon API bundles - collections and flows in CI"
   homepage "https://beacon.quizuncle.com/"
   url "https://github.com/quizuncle/beacon-releases/releases/download/v0.3.0/beacon-cli-0.3.0.js"
-  version "0.3.0"
   sha256 "5cafb8c8611aa7b351e96c80db95b074f3de5bc8e33258ad44a96b0c2ebfa418"
 
   # The artifact is a single esbuild bundle with a #!/usr/bin/env node shebang and no
@@ -18,7 +17,7 @@ class BeaconCli < Formula
     # one) fails at run time. This pins the Node this formula depends on.
     (bin/"beacon").write <<~SH
       #!/bin/bash
-      exec "#{Formula["node"].opt_bin}/node" "#{libexec}/beacon-cli.js" "$@"
+      exec "#{formula_opt_bin("node")}/node" "#{libexec}/beacon-cli.js" "$@"
     SH
     chmod 0755, bin/"beacon"
   end
