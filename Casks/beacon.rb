@@ -1,12 +1,12 @@
 cask "beacon" do
-  version "0.3.0"
+  version "0.3.2"
 
   on_arm do
-    sha256 "6f457d0328ecdd07d468e667fcfed0539540099333a8d3a1da5c80c5cf6db2e3"
+    sha256 "1a220961052ddf7ec1470cd83be0d4f8e9ead860d9125ba1ce517832d255e9cf"
     url "https://github.com/quizuncle/beacon-releases/releases/download/v#{version}/Beacon-#{version}-arm64.dmg"
   end
   on_intel do
-    sha256 "a65e37f19d10c10b8a848bf90cb840263623001b5fc03aa9bd0cb67162fd6945"
+    sha256 "e8cefba5193d021074cd00e8a7d8c4f7a62ca5d2d50eac10740326476baf1c02"
     url "https://github.com/quizuncle/beacon-releases/releases/download/v#{version}/Beacon-#{version}.dmg"
   end
 
