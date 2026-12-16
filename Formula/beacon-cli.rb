@@ -1,8 +1,8 @@
 class BeaconCli < Formula
   desc "Headless runner for Beacon API bundles - collections and flows in CI"
   homepage "https://beacon.quizuncle.com/"
-  url "https://github.com/quizuncle/beacon-releases/releases/download/v0.5.0/beacon-cli-0.5.0.js"
-  sha256 "5fa7d0438277e1068ace4e2b788180b4529ee02e31cc46868977daf64940ad09"
+  url "https://github.com/quizuncle/beacon-releases/releases/download/v0.6.0/beacon-cli-0.6.0.js"
+  sha256 "4f9d845dc0e7591fb00da6a57715732b64cd8da8ff5d2b75f8526768dec3b329"
 
   # The artifact is a single esbuild bundle with a #!/usr/bin/env node shebang and no
   # dependencies of its own; it needs a Node >= 20 runtime and nothing else.
